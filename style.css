@@ -2,6 +2,7 @@ body {
   font-family: Roboto;
   padding: 0;
   margin: 0;
+  width: 100vh;
 }
 
 p {
@@ -109,33 +110,33 @@ p {
   text-align: center;
 }
 
-.testimonial-section{
+.testimonial-section {
   background-color: #e5e7eb;
   padding: 50px 500px;
 }
 
-.testimonial-section .quote{
+.testimonial-section .quote {
   font-size: 36px;
   font-style: italic;
   font-weight: lighter;
 }
-.testimonial-section .speaker{
+.testimonial-section .speaker {
   text-align: end;
 }
 
-.sign_up-section{
+.sign_up-section {
   display: flex;
   justify-content: center;
-  align-items: center;  
+  align-items: center;
   padding: 100px 500px;
 }
 
-.sign_up{
+.sign_up {
   background-color: #3882f6;
   display: flex;
   padding: 50px 100px;
   width: 100%;
-  border-radius: 10px ;
+  border-radius: 10px;
   justify-content: space-between;
   align-items: center;
 }
@@ -145,12 +146,12 @@ p {
   color: #f9faf8;
 }
 
-.sign_up .info .heading{
+.sign_up .info .heading {
   font-weight: bold;
   font-size: 18px;
 }
 
-.sign_up button{
+.sign_up button {
   border: 2px solid #f9faf8;
   border-radius: 5px;
   padding: 5px 30px;
@@ -159,7 +160,7 @@ p {
   font-size: 12px;
 }
 
-.footer{
+.footer {
   background-color: #1f2937;
   text-align: center;
   padding: 20px;
